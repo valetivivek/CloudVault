@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+go.sum
+
+# Build outputs
+infra/cdk.out/
+infra/.build/
+infra/dist/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Test
+coverage/
+*.test
+
+# Local env
+.env
+.env.local
